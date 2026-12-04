@@ -52,7 +52,7 @@ recordings of all talks and the corresponding slides on the [NFDI4DS Website](ht
 
 ### 2027
 
-**We have a new timeslot 03:00PM**
+**We have a new timeslot 03:00PM every 4th Tuesday of the month**
 
 | Date & Time          | Speaker                      | Title / Topic                                                                                            | Link to Slides |
 |----------------------|------------------------------|----------------------------------------------------------------------------------------------------------|----------------|
