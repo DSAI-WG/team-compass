@@ -56,9 +56,9 @@ recordings of all talks and the corresponding slides on the [NFDI4DS Website](ht
 
 | Date & Time          | Speaker                      | Title / Topic                                                                                            | Link to Slides |
 |----------------------|------------------------------|----------------------------------------------------------------------------------------------------------|----------------|
-| 26.01.2027 03:00PM   | TBD                          | TBD                                                                                                      | [Slides](#)    |
-| 23.02.2027 **04:00PM**   | Christopher Barrie       | AI in Science / Reproducible Workflows with AI [TBD] <br>*(please note unusual time)*                    | [Slides](#)    |
-| 23.03.2027 03:00PM   | TBD                          | TBD                                                                                                      | [Slides](#)    |
+| 26.01.2027 03:00PM   | Patrick Crehan               | pending                                                                                                  | [Slides](#)    |
+| 23.02.2027 **04:00PM**   | Christopher Barrie       | AI in Science / Reproducible Workflows with AI<br>*(please note unusual time)*                           | [Slides](#)    |
+| 23.03.2027 03:00PM   | Anais Guillem                | pending                                                                                                  | [Slides](#)    |
 | 27.04.2027 03:00PM   | TBD                          | TBD                                                                                                      | [Slides](#)    |
 | 25.05.2027 03:00PM   | TBD                          | TBD                                                                                                      | [Slides](#)    |
 | 22.06.2027 03:00PM   | TBD                          | TBD                                                                                                      | [Slides](#)    |
